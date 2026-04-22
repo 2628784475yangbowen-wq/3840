@@ -1,0 +1,6 @@
+torch>=2.0
+datasets>=2.14
+numpy
+tqdm
+scikit-learn
+matplotlib

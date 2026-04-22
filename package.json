@@ -1,0 +1,15 @@
+{
+  "name": "final_project_3840",
+  "version": "1.0.0",
+  "description": "Implementation of the project proposal: 4-way news-topic classification on the AG News corpus. Baseline is a BiLSTM over GloVe-100d word embeddings; the improved model adds a self-attention layer on top of the BiLSTM outputs.",
+  "main": "make_report.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "docx": "^9.6.1"
+  }
+}

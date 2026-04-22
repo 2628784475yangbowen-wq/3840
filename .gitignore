@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# Local/editor files
+.claude/
+.DS_Store
+Thumbs.db
+
+# Large local datasets / pretrained vectors
+glove.6B.100d.txt
+glove.6B.zip
+*.pt
+*.pth
+checkpoints/
+
+# Jupyter runtime
+.ipynb_checkpoints/
